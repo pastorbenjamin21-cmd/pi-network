@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaction History — Pi Network Virtual Card</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="08272063bac9b35f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pi-purple': '#593B8B',
+        'pi-purple-dark': '#3D1D6E',
+        'pi-gold': '#FBB44A',
+        'on-pi-gold': '#291800',
+        'light-primary': '#412272',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#593B8B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#835500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDB64C',
+        'light-on-secondary-container': '#291800',
+        'light-tertiary': '#453100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#614700',
+        'light-on-tertiary-container': '#FFDF9F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#FDF7FF',
+        'light-on-background': '#1D1A23',
+        'light-surface': '#FDF7FF',
+        'light-surface-dim': '#DED8E4',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F1FE',
+        'light-surface-container': '#F2EBF8',
+        'light-surface-container-high': '#ECE6F3',
+        'light-surface-container-highest': '#E6E0ED',
+        'light-on-surface': '#1D1A23',
+        'light-surface-variant': '#E8DFEE',
+        'light-on-surface-variant': '#4A4550',
+        'light-outline': '#7B7581',
+        'light-outline-variant': '#CCC3D2',
+        'light-inverse-surface': '#322F39',
+        'light-inverse-on-surface': '#F5EEFB',
+        'light-inverse-primary': '#D5BBFF',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'light-success': '#006D30',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#95F8A7',
+        'light-on-success-container': '#00210A',
+        'dark-primary': '#D5BBFF',
+        'dark-on-primary': '#3D1D6E',
+        'dark-primary-container': '#593B8B',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB953',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#C3841A',
+        'dark-on-secondary-container': '#211200',
+        'dark-tertiary': '#E7C273',
+        'dark-on-tertiary': '#402D00',
+        'dark-tertiary-container': '#614700',
+        'dark-on-tertiary-container': '#FFDF9F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#14121B',
+        'dark-on-background': '#E6E0ED',
+        'dark-surface': '#14121B',
+        'dark-surface-dim': '#14121B',
+        'dark-surface-bright': '#3B3841',
+        'dark-surface-container-lowest': '#0F0D15',
+        'dark-surface-container-low': '#1D1A23',
+        'dark-surface-container': '#211E27',
+        'dark-surface-container-high': '#2B2932',
+        'dark-surface-container-highest': '#36333D',
+        'dark-on-surface': '#E6E0ED',
+        'dark-surface-variant': '#4A4550',
+        'dark-on-surface-variant': '#CCC3D2',
+        'dark-outline': '#958E9B',
+        'dark-outline-variant': '#4A4550',
+        'dark-inverse-surface': '#E6E0ED',
+        'dark-inverse-on-surface': '#322F39',
+        'dark-inverse-primary': '#6D4EA0',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+        'dark-success': '#79DB8D',
+        'dark-on-success': '#003916',
+        'dark-success-container': '#005323',
+        'dark-on-success-container': '#95F8A7',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col border-x border-light-outline-variant/60">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-pi-purple text-light-on-primary px-4 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <a href="../09-card-dashboard/CardDashboard.html" aria-label="Back to Dashboard" class="inline-flex items-center justify-center w-11 h-11 rounded-full hover:bg-pi-purple-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">Transactions</h1>
+      </div>
+      <span class="font-mono text-mono-sm text-pi-gold tabular-nums" data-design-text-token="mono-sm">$240.00</span>
+    </header>
+
+    <main class="flex-1 p-4 flex flex-col gap-3.5 pb-24">
+
+      <!-- Search -->
+      <div class="relative flex items-center">
+        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+        <input id="searchInput" type="search" oninput="filterTx()" placeholder="Search merchant name" aria-label="Search transactions" class="w-full min-h-[44px] pl-10 pr-3.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+      </div>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1">
+        <button type="button" onclick="setFilter(&#39;all&#39;, this)" class="filter-chip min-h-[36px] px-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0">All</button>
+        <button type="button" onclick="setFilter(&#39;Completed&#39;, this)" class="filter-chip min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md shrink-0">Completed</button>
+        <button type="button" onclick="setFilter(&#39;Pending&#39;, this)" class="filter-chip min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md shrink-0">Pending</button>
+        <button type="button" onclick="setFilter(&#39;Declined&#39;, this)" class="filter-chip min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md shrink-0">Declined</button>
+      </div>
+
+      <!-- List -->
+      <div id="txContainer" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg divide-y divide-light-outline-variant/60">
+        <a href="../12-transaction-details/TransactionDetails.html" data-status="Completed" data-name="cloudsoft hosting" class="tx-row p-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-10 h-10 rounded-md bg-light-surface-container text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">cloud</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">CloudSoft Hosting</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dec 12, 2026 • Completed</p>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">-$18.50</span>
+        </a>
+
+        <a href="../12-transaction-details/TransactionDetails.html" data-status="Completed" data-name="harbor roasters" class="tx-row p-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-10 h-10 rounded-md bg-light-surface-container text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_cafe</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Harbor Roasters</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dec 10, 2026 • Completed</p>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">-$6.40</span>
+        </a>
+
+        <a href="../12-transaction-details/TransactionDetails.html" data-status="Pending" data-name="metro transit pass" class="tx-row p-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-10 h-10 rounded-md bg-light-warning-container text-light-on-warning-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">schedule</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Metro Transit Pass</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dec 09, 2026 • Pending</p>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">-$12.00</span>
+        </a>
+
+        <a href="../12-transaction-details/TransactionDetails.html" data-status="Declined" data-name="northstar digital" class="tx-row p-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-10 h-10 rounded-md bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">error</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Northstar Digital</p>
+              <p class="font-body text-body-sm text-light-error" data-design-text-token="body-sm">Dec 07, 2026 • Declined</p>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-md">$49.00</span>
+        </a>
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 text-center flex flex-col items-center gap-2">
+        <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant" aria-hidden="true">receipt_long</span>
+        <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No matching transactions</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Try adjusting your search or status filter.</p>
+      </div>
+
+    </main>
+
+    <!-- Virtual Card Bottom Navigation -->
+    <nav aria-label="Virtual Card Navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5 grid grid-cols-4 gap-1">
+      <a href="../09-card-dashboard/CardDashboard.html" class="flex flex-col items-center justify-center min-h-[48px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">credit_card</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Dashboard</span>
+      </a>
+      <a href="TransactionHistory.html" class="flex flex-col items-center justify-center min-h-[48px] rounded-md text-light-primary bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Transactions</span>
+      </a>
+      <a href="../13-help-support/HelpSupport.html" class="flex flex-col items-center justify-center min-h-[48px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">support_agent</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Support</span>
+      </a>
+      <a href="../01-pi-home/PiNetworkHome.html" class="flex flex-col items-center justify-center min-h-[48px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Pi Home</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    let activeStatus = 'all';
+    function setFilter(status, btn) {
+      activeStatus = status;
+      document.querySelectorAll('.filter-chip').forEach(c => {
+        c.className = 'filter-chip min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md shrink-0';
+      });
+      btn.className = 'filter-chip min-h-[36px] px-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0';
+      filterTx();
+    }
+    function filterTx() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      let shown = 0;
+      document.querySelectorAll('.tx-row').forEach(row => {
+        const matchStatus = activeStatus === 'all' || row.dataset.status === activeStatus;
+        const matchQuery = !q || row.dataset.name.includes(q);
+        const visible = matchStatus && matchQuery;
+        row.hidden = !visible;
+        if (visible) shown++;
+      });
+      document.getElementById('txContainer').hidden = shown === 0;
+      document.getElementById('emptyState').hidden = shown > 0;
+    }
+  </script>
+
+
+</body></html>

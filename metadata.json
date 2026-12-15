@@ -1,0 +1,6 @@
+{
+  "name": "Pi Network Virtual Card",
+  "description": "Interactive prototype for the proposed Pi Network Virtual Card experience, covering eligibility, wallet connection, disclosures, application tracking, card controls, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
